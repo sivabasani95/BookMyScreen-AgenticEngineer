@@ -41,30 +41,25 @@
 \- Definition of done: main.jsx contains clear and useful comments/documentation, existing functionality is unchanged, and no files outside the write scope are modified.
 
 
-
 \## Results
+\-===================
 
-
-
+d
 \### Session A
 
+\- Merge decision: Keep and merge
 
+\- Reason: Agent A completed the assigned task successfully. It modified only BookMyScreen-Project/src/App.jsx and added useful documentation       
+           comments without changing the application functionality.
 
-\- Merge decision:
-
-\- Reason:
-
-\- Commits on this branch:
-
+\- Commits on this branch: 050d1a4 Improve App component documentation
 
 
 \### Session B
 
+\- Merge decision: Keep and merge
 
-
-\- Merge decision:
-
-\- Reason:
-
-\- Commits on this branch:
+\- Reason: Agent B completed the assigned task successfully. It modified only BookMyScreen-Project/src/main.jsx and added useful 
+                   documentation comments without changing the application functionality.
+\- Commits on this branch: 1666fed Improve main entry point documentation
 
